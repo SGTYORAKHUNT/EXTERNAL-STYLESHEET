@@ -1,0 +1,102 @@
+/*======BODY STYLLING======*/
+body { 
+    background-color: #fff8e7; 
+    box-sizing: border-box; 
+    border: 10px solid black;
+} 
+/*========MAIN=======*/
+#main { 
+    color: #7A3B10;
+}  
+/*========PARAGRAPH======*/
+p { 
+    color: #3a2418; 
+    font-size: 1rem; 
+    line-height: 1.6; 
+    font-weight: bold; 
+}  
+/*========LIST ITEM=======*/
+li { 
+    color: #7a3b10; 
+}  
+/*=======SECTION========*/
+section {
+    background-color: #6b4423;  
+} 
+/*=======HEADER======*/
+h1 {
+    color: #ffffff; 
+    font-size: 2.5rem; 
+    text-align: center; 
+}  
+/*======HEADER PARAGRAPH=======*/
+p {
+    color: #ffffff; 
+    font-size: 1.125rem; 
+    line-height: 1.6; 
+    text-align: center;
+}  
+/*=======HEADER=====*/
+h2 {
+    color: #6b4423;
+    font-size: 1.8rem;
+}  
+/*=======ABOUT STYLING======*/ 
+#about {
+    color: #3a2418; 
+    font-size: 1rem; 
+    line-height: 1.6;
+}  
+/*=======HEADER 3 STYLING====*/ 
+h3 {
+    color: #6b4423; 
+    font-size: 1.3rem; 
+    font-style: italic;
+} 
+/*=======SCHEDULE STYLING=====*/
+#schedule { 
+    color: #3a2418;
+    font-size: 1rem; 
+    line-height: 1.6;
+}  
+/*======DATE REGISTRY=====*/
+#register {
+    background-color: #f3e5d0; 
+    color: #3a2418; 
+    font-size: 1rem; 
+    line-height: 1.6; 
+}  
+/*======FORM STYLING=====*/
+form { 
+    border: 2px solid #6b4423; 
+    border-radius: 8px; 
+    padding: 1.5rem;
+}  
+/*=======FOOTER STYLING======*/ 
+.footer {
+    color: #3a2418; 
+    font-size: 1rem; 
+    line-height: 1.6;
+}  
+/*======HEADER STYLING======*/
+.header {
+    color: #3a2418; 
+    font-size: 1rem; 
+    line-height: 1.6;
+}
+/*=====PSEUDO-CLASS======*/ 
+*:focus-visible { 
+    outline: 2px solid #660000; 
+    outline-offset: 2px;
+} 
+/*=====CONTAINER======*/ 
+.container {
+    max-width: fit-content; 
+    margin: 0 auto; 
+    padding: 15
+} 
+/*=====FLEX-ROW=====*/ 
+.flex-row {
+    display: flex; 
+    gap: 10px; 
+}
